@@ -1,0 +1,29 @@
+@charset "utf-8";
+
+/* Set the SVG size */
+svg {
+    width: 75%;
+    height: auto;
+    border: 5px dotted grey;
+}
+
+/* Set the transition */
+#bar {
+    transition: width 0.5s;
+    width: 0;
+}
+
+/* Change the cursor */
+svg:hover {
+    cursor: pointer;
+}
+
+/* Set the active width */
+svg:active #bar {
+    width: 0;
+}
+
+/* Set the font */
+text {
+    font-family: Georgia, serif;
+}
